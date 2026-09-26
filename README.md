@@ -1,4 +1,3 @@
 杂鱼～杂鱼～
 其他网站的服务状态https://uptime.maomaomc.dpdns.org
-
 实际上服务状态内的字点了可以跳转哦～
