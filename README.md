@@ -4,6 +4,6 @@
 
 实际上服务状态内的字点了可以跳转哦～
 
-<a href="https://www.bilibili.com/video/BV1UT42167xb/" target="_blank">神秘视频:B站</a>
+[神秘视频:B站](https://www.bilibili.com/video/BV1UT42167xb/)
 
-<a href="https://youtu.be/dQw4w9WgXcQ" target="_blank">神秘视频:YouTube</a>
+[神秘视频:YouTube](https://youtu.be/dQw4w9WgXcQ?si=fILlJNTQK5_w3XRC/)
