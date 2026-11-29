@@ -1,6 +1,0 @@
-1. 按 Win 键搜 PowerShell，右键“以管理员身份运行”
-2. 粘贴这行回车：winget install Cloudflare.cloudflared
-3. 装完关掉窗口，重新打开 PowerShell
-4. 粘贴这行回车：cloudflared access tcp --hostname link.bigmaomc.dpdns.org --url localhost:25565
-5. 看到 Start Websocket listener 后，这个窗口别关，最小化
-6. 打开 Minecraft → 添加服务器 → 地址填：localhost:25565
